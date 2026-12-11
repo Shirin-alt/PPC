@@ -73,6 +73,24 @@ h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:2.6r
 .themebox{margin-top:14px}
 .cordial{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.45rem;font-weight:600;color:var(--gold);margin:0 0 12px}
 .badge em{display:block;font-style:normal;font-weight:600;font-size:1.05rem;color:var(--ink);margin-top:4px}
+.badge-btn{display:block;width:100%;font:inherit;color:inherit;cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent}
+.badge-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hint{display:block;margin-top:4px;font-size:.82rem;color:var(--soft)}
+.badge em.top{color:var(--gold);font-size:.98rem;margin-top:2px}
+.seeyou{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;font-weight:700;color:var(--deep);line-height:1.2;margin:16px 0 0}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(15,28,21,.6);display:flex;align-items:flex-end;justify-content:center}
+.ov[hidden]{display:none}
+.panel{width:100%;max-width:460px;max-height:88%;display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:1.5px solid var(--gold);border-radius:24px 24px 0 0;padding:18px 18px calc(12px + env(safe-area-inset-bottom,0px))}
+.phead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.phead .h2{margin:0;font-size:1.45rem;line-height:1.1}
+.x{flex:none;border:0;background:rgba(127,182,142,.25);color:var(--ink);width:38px;height:38px;border-radius:50%;font-size:1.5rem;line-height:1;cursor:pointer}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.tabs button{font:inherit;font-weight:600;padding:10px 6px;border-radius:12px;border:1.5px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:linear-gradient(135deg,#e6d59b,#b99a4e 55%,#e6d59b);color:#2a2410}
+.plist{flex:1;min-height:0;overflow-y:auto;text-align:left}
+.plist ol{margin:0;padding-left:2.2em}
+.plist li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.plist .tot{margin:12px 0 4px;font-weight:600;color:var(--deep)}
 </style>
 </head>
 <body>
@@ -83,7 +101,7 @@ h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:2.6r
   <img class="pin logo" src="logo.png.jpg" alt="Prince of Peace College, Inc. logo" width="112" height="112">
   <p class="college">Prince of Peace College, Inc.</p>
   <h1>4th Pinning Ceremony</h1>
-  <p class="cordial">You are cordially invited</p>
+  <p class="cordial">You are cordially invited!</p>
   <div class="ribbon">Dear PPCean LET Passers of 2026!</div>
 
   <p class="msg first"><strong>Congratulations on passing the Licensure Examination for Teachers!</strong> We are truly proud of you and your achievements.</p>
@@ -91,10 +109,10 @@ h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:2.6r
 
   <div class="rule" aria-hidden="true">✦</div>
 
-  <div class="badges"><div class="badge"><small>Recognition of</small><b>2026 LET Passers</b></div>
-  <div class="badge"><small>Special Recognition of the</small><b>First-Ever LET Topnotcher</b><em>Ms. Maribeth D. Florida</em></div></div>
+  <div class="badges"><button type="button" class="badge badge-btn" id="open"><small>Recognition of</small><b>2026 LET Passers</b><span class="hint">Tap to view the list of passers ›</span></button>
+  <div class="badge"><small>Special Recognition of the</small><b>First-Ever LET Topnotcher</b><em>Ms. Maribeth D. Florida, LPT</em><em class="top">Top 7, LET 2026</em></div></div>
 
-  <div class="themebox"><p class="themelabel">Theme</p>
+  <div class="themebox"><p class="themelabel">Theme:</p>
   <p class="theme">“Pinned with Purpose, Inspired by Excellence: Shaping the Next Generation of Professionals”</p></div>
 
   <div class="rule" aria-hidden="true">✦</div>
@@ -121,7 +139,6 @@ h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:2.6r
     </div>
   </div>
 
-  <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=4th+Pinning+Ceremony+-+Prince+of+Peace+College,+Inc.&dates=20261214T010000Z/20261214T040000Z&location=Prince+of+Peace+College,+Inc.&details=Recognition+of+2026+LET+Passers.+Attire:+Semi-formal+or+Sunday-best.">Add to my calendar</a>
 
   <div class="rule" aria-hidden="true">✦</div>
 
@@ -129,7 +146,11 @@ h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:2.6r
   <p class="msg">You are a living reminder of what our institution stands for:</p>
   <p class="motto"><span>We make achievers.</span><span>We build futures.</span><span>We change lives.</span></p>
   <p class="closing">Once a PPCean, always a PPCean!</p>
-  <p class="msg first">We can’t wait to celebrate with you. See you there!</p>
+
+  <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=4th+Pinning+Ceremony+-+Prince+of+Peace+College,+Inc.&dates=20261214T010000Z/20261214T040000Z&location=Prince+of+Peace+College,+Inc.&details=Recognition+of+2026+LET+Passers.+Attire:+Semi-formal+or+Sunday-best.">Add to my calendar</a>
+
+  <div class="rule" aria-hidden="true">✦</div>
+  <p class="seeyou">We can’t wait to celebrate with you.<br>See you there!</p>
 </section>
 </main>
 <span class="spark" style="width:7px;height:7px;top:12%;left:8%"></span>
@@ -143,5 +164,101 @@ function set(i,v){document.getElementById(i).textContent=v}
 function p(){var s=Math.max(0,Math.floor((t-Date.now())/1000));set("d",Math.floor(s/86400));set("h",Math.floor(s%86400/3600));set("m",Math.floor(s%3600/60));set("s",s%60)}
 p();setInterval(p,1000)})();
 </script>
+<div class="ov" id="ov" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="pt">
+    <div class="phead"><p class="h2" id="pt">Recognition of 2026 LET Passers</p><button type="button" class="x" id="x" aria-label="Close">×</button></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" id="t0" aria-selected="true">Elementary Level</button><button type="button" role="tab" id="t1" aria-selected="false">Secondary Level</button></div>
+    <div class="plist" id="pl" tabindex="0"></div>
+  </div>
+</div>
+<script>
+(function(){
+var D=[`Arandia, Mary Zildjian May M.
+Arillas, Howard James M.
+Atienza, Kasandra Coline R.
+Bunquin, Arian Ellaine H.
+Caguete, Justine Kyla G.
+Calda, Mark Dion A.
+Capistrano, Aprilinville M.
+Chuangco, Clarisse P.
+De Leon, Patrick Joseph P.
+De los Reyes, Emerlinda M.
+Delos Reyes, Marilyn B.
+Doce, Celesty R.
+Dupal-Ag, Angeline M.
+Espanola, Angelica A.
+Evangelista, Princess C.
+Futo, Kimberly
+Galicha, Carmela S.
+Gelaver, Jemabelle G.
+Lalongisip, Ralph Paolo T.
+Laurio, Eduardo Jr. G.
+Macacunog, Edna R.
+Magbuhos, Ian Jef A.
+Malapajo, Meuslhie Anne E.
+Malibiran, Krisbell V.
+Mancil, Ma. Camila T.
+Menguete, Lyka Rose B.
+Montoya, John Marc Ivan B.
+Ocampo, Rachelle C.
+Olalia, Rosalie G.
+Omar, Nor Hazim
+Panganiban, Therezalyn Deinheill M.
+Pangilinan, Jolyme A.
+Ponce, Erlen P.
+Restar, Hermy Rose H.
+Saballa, Florida A.
+Silang, Charlota M.
+Vasquez, Jona`.split("\n"),`Abanilla, Sherelyn C.
+Advincula, Xiena Caila C.
+Apostol, Laica C.
+Areola, Janille Anne C.
+Areola, Joshua C.
+Azarcon, John Lemuel V.
+Balabat, Maria Corah C.
+Boongaling, Yvonne L.
+Caniaberal, Sophia R.
+Canteras, Krista Leigh
+Caro, Reymond B.
+Cuervo, Michelle Lorraine
+Dandan, Jane I.
+De Castro, Realyn W.
+De Chavez, Lenneivee T.
+Delima, Richard B.
+Dimayacyac, Nicole B.
+Evangelista, Adelaida M.
+Gapasen, Roger Jr. F.
+Gadores, Raymond E.
+Garcia, Czarina Keith C.
+Garcia, Shaira S.
+Hernandez, Laira M.
+Jalac, Jade Anne N.
+Lambongog, Melkie V.
+Lascano, John Randolf I.
+Lopez, Melane J.
+Magabo, John Benedict
+Magnaye, Arianne Joy M.
+Mansalapuz, Christine Joy
+Maranan, Jane Larra May B.
+Marasigan, Reniel E.
+Mata, Cielo Mae S.
+Matas, Judy Ann J.
+Salvador, Abegail M.
+Sioco, Zandara B.
+Velasco, George Paytone`.split("\n")];
+var ov=document.getElementById("ov"),pl=document.getElementById("pl"),op=document.getElementById("open");
+function show(i){var L=D[i];pl.innerHTML="<ol>"+L.map(function(n){return "<li>"+n+"</li>"}).join("")+"</ol><p class=\"tot\">Total: "+L.length+"</p>";
+document.getElementById("t0").setAttribute("aria-selected",i===0);document.getElementById("t1").setAttribute("aria-selected",i===1);pl.scrollTop=0}
+function openM(){show(0);ov.hidden=false;document.body.style.overflow="hidden";document.getElementById("x").focus()}
+function closeM(){ov.hidden=true;document.body.style.overflow="";op.focus()}
+op.addEventListener("click",openM);
+document.getElementById("x").addEventListener("click",closeM);
+document.getElementById("t0").addEventListener("click",function(){show(0)});
+document.getElementById("t1").addEventListener("click",function(){show(1)});
+ov.addEventListener("click",function(e){if(e.target===ov)closeM()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!ov.hidden)closeM()});
+})();
+</script>
 </body>
 </html>
+
